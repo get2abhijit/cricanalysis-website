@@ -176,3 +176,5 @@ figcaption { font-size: .86rem; color: var(--muted); margin-top: .5rem; }
 .prose details.method[open] summary { margin-bottom: .6rem; }
 .prose details.method > :last-child { margin-bottom: 0; }
 .prose .ps { font-size: .9rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .9rem; margin-top: 2rem; }
+.prose details.method.warn { background: var(--ball-soft); }
+.prose details.method.warn summary { color: var(--ball); }
