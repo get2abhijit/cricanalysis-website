@@ -134,10 +134,11 @@ figcaption { font-size: .86rem; color: var(--muted); margin-top: .5rem; }
 .button { display: inline-flex; align-items: center; gap: .4rem; background: var(--ink); color: var(--paper); text-decoration: none; padding: .65rem 1.1rem; border-radius: 8px; font-weight: 600; font-size: .95rem; }
 .button:hover { background: var(--pitch); color: #fff; }
 
-.sources { font-size: .9rem; border-top: 1px solid var(--line); padding-top: 1rem; margin-top: 2.5rem; }
-.sources h2 { font: 700 1rem var(--sans); margin: 0 0 .6rem; }
-.sources ol { padding-left: 1.2rem; }
-.sources li { margin-bottom: .4rem; color: var(--muted); }
+.sources { font-size: .78rem; line-height: 1.35; border-top: 1px solid var(--line); padding-top: .8rem; margin-top: 2rem; }
+.sources h2 { font: 700 .95rem var(--sans); margin: 0 0 .4rem; }
+.sources ol { padding-left: 1.7rem; margin: 0; }
+.sources li { margin-bottom: .2rem; color: var(--muted); break-inside: avoid; }
+@media (min-width: 700px) { .sources ol { columns: 2; column-gap: 1.75rem; } }
 
 .article-foot { max-width: var(--measure); border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: .95rem; }
 
