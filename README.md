@@ -37,4 +37,4 @@ The domain used to host Abhijit's personal site, which now lives at https://get2
 
 ## Photos
 
-`assets/images/` holds the analysts' photos (square, about 320 px, metadata removed). Aniket's card shows initials until `aniket-kashikar.jpg` is added and the About page is updated to use it.
+`assets/images/` holds the analysts' photos (square, about 320 px, metadata removed). Both analysts’ photos are in place.
