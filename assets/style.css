@@ -169,3 +169,10 @@ figcaption { font-size: .86rem; color: var(--muted); margin-top: .5rem; }
 
 .avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; display: block; margin-bottom: .8rem; border: 3px solid var(--card); box-shadow: 0 0 0 1px var(--line); }
 .person .initials { width: 96px; height: 96px; font-size: 1.6rem; }
+
+/* Collapsible method note and closing P.S. in articles */
+.prose details.method { background: var(--pitch-soft); border-radius: 10px; padding: .7rem 1.2rem; margin: 1.25rem 0; font-size: .95rem; }
+.prose details.method summary { cursor: pointer; font: 700 .78rem/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--pitch); }
+.prose details.method[open] summary { margin-bottom: .6rem; }
+.prose details.method > :last-child { margin-bottom: 0; }
+.prose .ps { font-size: .9rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .9rem; margin-top: 2rem; }
