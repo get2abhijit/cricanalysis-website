@@ -29,6 +29,12 @@ sitemap.xml, robots.txt    For search engines
 
 Preview locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
 
+## Drafts (unlisted)
+
+`drafts/` holds review copies that are live by direct link only (for example `https://cricanalysis.in/drafts/index.html`). They carry `<meta name="robots" content="noindex, nofollow">`, have no canonical URL, and are not linked from any page or listed in `sitemap.xml`. Anyone with the link, or anyone browsing this repository on GitHub, can still read them.
+
+To publish a draft: move it to `articles/`, remove the robots meta tag and the draft banner, add canonical/og tags, then follow "Adding an article" above.
+
 ## Domain
 
 `cricanalysis.in` is served from this repo (`CNAME`). Canonical URLs, `sitemap.xml` and `robots.txt` use `https://cricanalysis.in/`; `404.html` uses root-absolute paths (`/assets/...`).
