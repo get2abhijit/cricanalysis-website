@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ask your AI assistant about T20I cricket — cricanalysis.in</title>
-  <meta name="description" content="CricketIQ now connects to Claude and ChatGPT. Ask about men&#x27;s T20 internationals in plain English and get answers from ball-by-ball data, with player batting hands and bowling styles.">
+  <meta name="description" content="CricketIQ now connects to Claude and ChatGPT. Ask about men&#x27;s and women&#x27;s T20 internationals in plain English and get answers from ball-by-ball data, with player batting hands and bowling styles.">
   <link rel="canonical" href="https://cricanalysis.in/articles/cricketiq-mcp.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="cricanalysis.in">
   <meta property="og:title" content="Ask your AI assistant about T20I cricket">
-  <meta property="og:description" content="CricketIQ now connects to Claude and ChatGPT. Ask about men&#x27;s T20 internationals in plain English and get answers from ball-by-ball data, with player batting hands and bowling styles.">
+  <meta property="og:description" content="CricketIQ now connects to Claude and ChatGPT. Ask about men&#x27;s and women&#x27;s T20 internationals in plain English and get answers from ball-by-ball data, with player batting hands and bowling styles.">
   <meta property="og:url" content="https://cricanalysis.in/articles/cricketiq-mcp.html">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary">
@@ -46,7 +46,7 @@
         <header class="article-head">
           <p class="kicker">Data project</p>
           <h1>Ask your AI assistant about T20I cricket</h1>
-          <p class="standfirst">CricketIQ, our ball-by-ball database of men's T20 internationals, now plugs into the AI assistant you already use. Ask a question in plain English; the assistant looks up the actual numbers before it answers.</p>
+          <p class="standfirst">CricketIQ, our ball-by-ball database of men's and women's T20 internationals, now plugs into the AI assistant you already use. Ask a question in plain English; the assistant looks up the actual numbers before it answers.</p>
           <div class="byline"><span>By <strong>Abhijit Deshpande</strong></span><span>December 2026</span><span>5 min read</span></div>
         </header>
         <div class="prose">
@@ -54,7 +54,7 @@
 <p><a class="button" href="https://criciq-cricanalysisde.streamlit.app/" rel="noopener noreferrer">Open the CricketIQ app <span aria-hidden="true">↗</span></a></p>
 
 <h2>What it is</h2>
-<p>CricketIQ holds every men's T20 international that <a href="https://cricsheet.org/" rel="noopener noreferrer">Cricsheet</a> publishes, ball by ball, joined to our <a href="player-profiles.html">player profiles</a>: who bats left-handed, who bowls left-arm spin, who keeps wicket. It covers full members and the Associate nations we write about here, and picks up new matches automatically every day.</p>
+<p>CricketIQ holds every men's and women's T20 international that <a href="https://cricsheet.org/" rel="noopener noreferrer">Cricsheet</a> publishes, ball by ball, joined to our <a href="player-profiles.html">player profiles</a>: who bats left-handed, who bowls left-arm spin, who keeps wicket. It covers full members and the Associate nations we write about here, and picks up new matches automatically every day.</p>
 <p>Until now you used it through the CricketIQ web app. It now also has an <strong>MCP server</strong>: a standard connection that lets assistants such as Claude and ChatGPT query the database while they answer you. You ask; the assistant chooses the right lookup, reads the figures and explains them.</p>
 
 <h2>What you can ask</h2>
@@ -63,7 +63,9 @@
   <li>Which Netherlands bowlers have the best death-overs economy since 2024?</li>
   <li>Compare Scotland and Nepal's batting strike rates by phase.</li>
   <li>How has this batter done against this bowler, ball by ball?</li>
+  <li>Which women's T20I openers score fastest in the powerplay since 2023?</li>
 </ul>
+<p>Questions are about men's cricket unless you mention women's: say "women's" and the assistant switches to the women's data.</p>
 <p>The same house rules apply as for our articles: ask the assistant how many balls or innings a figure rests on, and treat small samples with care (see <a href="small-samples.html">why small samples mislead</a>).</p>
 
 <h2>The server address</h2>
@@ -101,7 +103,7 @@
 <ul>
   <li><strong>Sign-in required.</strong> Everyone signs in with their name. Coach and Analyst also need a personal access code, which can be switched off at any time.</li>
   <li><strong>Read-only.</strong> The assistant can look things up; it can't change anything.</li>
-  <li><strong>Men's T20 internationals only.</strong> No women's cricket, ODIs, Tests or franchise leagues yet.</li>
+  <li><strong>T20 internationals only.</strong> Men's and women's, kept separate. No ODIs, Tests or franchise leagues yet.</li>
   <li><strong>Only as complete as Cricsheet.</strong> Refreshed daily from Cricsheet. If a match isn't there, it isn't here. Cricsheet currently leaves out all matches involving Afghanistan's men's team, so those games, and other teams' games against Afghanistan, are missing.</li>
   <li><strong>Free hosting.</strong> It runs on free tiers, so the first answer can be slow, and it may pause for a while if a month's free allowance runs out.</li>
   <li><strong>AI can be wrong.</strong> The figures come from the database; the reading of them is the assistant's. Check anything you plan to act on.</li>
