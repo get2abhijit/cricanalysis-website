@@ -108,6 +108,8 @@ a:hover { text-decoration-thickness: 2px; }
 .prose p, .prose ul, .prose ol { margin: 0 0 1.05rem; }
 .prose li { margin-bottom: .35rem; }
 .prose code { font: .9em var(--mono); background: var(--pitch-soft); padding: .1em .35em; border-radius: 4px; }
+.prose pre { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: .8rem 1rem; margin: 0 0 1.2em; }
+.prose pre code { background: none; padding: 0; font-size: 1rem; }
 .prose blockquote { margin: 1.5rem 0; padding: .2rem 0 .2rem 1.1rem; border-left: 3px solid var(--ball); color: var(--muted); font-style: italic; }
 
 .callout { background: var(--pitch-soft); border-radius: 10px; padding: 1rem 1.2rem; margin: 1.5rem 0; font-size: .97rem; }
