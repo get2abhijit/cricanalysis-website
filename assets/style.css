@@ -180,3 +180,11 @@ figcaption { font-size: .86rem; color: var(--muted); margin-top: .5rem; }
 .prose .ps { font-size: .9rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .9rem; margin-top: 2rem; }
 .prose details.method.warn { background: var(--ball-soft); }
 .prose details.method.warn summary { color: var(--ball); }
+
+/* CricketIQ plans: relative daily allowances */
+.plans { display: grid; gap: .6rem; margin: 1rem 0 1.25rem; }
+.plan { border: 1px solid var(--line); border-radius: 12px; padding: .75rem 1rem; background: var(--card); }
+.plan-top { display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
+.plan p { margin: .3rem 0 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+.plan-x { font-weight: 700; color: var(--pitch); background: var(--pitch-soft); border-radius: 999px; padding: .1rem .7rem; white-space: nowrap; }
+.plan-more { border-style: dashed; background: transparent; }
