@@ -157,6 +157,7 @@ figcaption { font-size: .86rem; color: var(--muted); margin-top: .5rem; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; }
 .site-footer a { color: var(--muted); }
 .site-footer nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.site-footer .visit-count { white-space: nowrap; }
 
 @media (max-width: 560px) {
   body { font-size: 1rem; }

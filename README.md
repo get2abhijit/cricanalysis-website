@@ -4,7 +4,7 @@ Static site for **cricanalysis.in**: evidence-led cricket analysis with a focus 
 
 Live: https://cricanalysis.in/ (GitHub Pages, deploy from `main`, custom domain via `CNAME`)
 
-Plain HTML and one stylesheet. No build step. The only script is [GoatCounter](https://www.goatcounter.com/) (privacy-friendly visitor counts, no cookies), added to every page except the `projects/player-profiles.html` redirect; stats are at https://cricanalysis-in.goatcounter.com/. Light and dark mode follow the reader's system setting.
+Plain HTML and one stylesheet. No build step. The only scripts are [GoatCounter](https://www.goatcounter.com/) (privacy-friendly visitor counts, no cookies), added to every page except the `projects/player-profiles.html` redirect; stats are at https://cricanalysis-in.goatcounter.com/. `assets/counter.js` shows the site-wide page-view total in the footer (needs "Allow adding visitor counts" enabled in GoatCounter settings). Light and dark mode follow the reader's system setting.
 
 ## Structure
 
