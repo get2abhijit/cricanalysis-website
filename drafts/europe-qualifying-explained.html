@@ -4,12 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>How a European side reaches a T20 World Cup: the qualifying ladder explained — DRAFT — cricanalysis.in</title>
-  <meta name="description" content="Thirty European teams entered qualifying for the 2028 men’s T20 World Cup. Six are left. How the sub-regional, regional and global stages work, and how Luxembourg, Denmark, Belgium, Austria, Italy and Spain have fared since 2021.">
+  <title>How a European side reaches a T20 World Cup: the ladder, the rankings and a season planner — DRAFT — cricanalysis.in</title>
+  <meta name="description" content="How European men’s teams qualify for the 2028 T20 World Cup, how the ICC T20I rating is calculated, how places go up and down, and a planner for testing a season.">
   <meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#101814" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/style.css">
+<style>
+.planner { border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; margin: 1.5rem 0; background: var(--card); }
+.planner h3 { margin-top: .4rem; }
+.pl-controls { display: flex; flex-wrap: wrap; gap: .75rem 1rem; margin: .8rem 0; align-items: flex-end; }
+.planner label { display: flex; flex-direction: column; gap: .25rem; font: 600 .8rem var(--sans); color: var(--muted); }
+.planner select, .planner input, .planner textarea { font: 400 .95rem var(--sans); padding: .45rem .6rem; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); color: var(--ink); max-width: 100%; }
+.planner input[type=number] { width: 4.5rem; }
+.planner textarea { width: 100%; min-height: 7rem; font-family: var(--mono); font-size: .85rem; }
+.planner button.button { border: 0; cursor: pointer; font-family: inherit; }
+.planner .pl-x { border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 6px; padding: .1rem .55rem; cursor: pointer; font-size: 1rem; }
+.planner .pl-me td { background: var(--pitch-soft); font-weight: 700; }
+.planner .pl-summary { font-weight: 700; margin: .8rem 0; }
+.planner .pl-note, .planner .pl-status { color: var(--muted); font-size: .9rem; }
+.planner table { font-size: .9rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -36,31 +52,41 @@
       <article>
         <header class="article-head">
           <p class="kicker">Explainer</p>
-          <h1>How a European side reaches a T20 World Cup</h1>
-          <p class="standfirst">Thirty European nations entered qualifying for the 2028 men’s T20 World Cup in Australia and New Zealand. After three sub-regional events in 2026, six remain. Since 2021 only one team from the six in our series, Italy, has climbed all the way to a World Cup.</p>
-          <div class="byline"><span>By <strong>Abhijit Deshpande</strong> and <strong>Aniket Kashikar</strong></span><span>Draft, 8 December 2026</span><span>7 min read</span></div>
+          <h1>How a European side reaches a T20 World Cup, and what the rankings really do</h1>
+          <p class="standfirst">Thirty European nations were drawn into qualifying for the 2028 men’s T20 World Cup in Australia and New Zealand. After three sub-regional events in 2026, six are left for the 2027 regional final. This piece explains the ladder, how the ICC rating works and how places are won and lost on it, and lets you test a season before it is played.</p>
+          <div class="byline"><span>By <strong>Abhijit Deshpande</strong> and <strong>Aniket Kashikar</strong></span><span>Draft, 20 December 2026</span><span>16 min read</span></div>
         </header>
         <div class="prose">
 <div class="callout warn"><p class="callout-title">Draft, not published</p>
-<p>Unlisted review copy. It is not linked from the site, not in the sitemap, and asks search engines not to index it. Figures checked 8 December 2026. <a href="index.html">All drafts</a>.</p></div>
+<p>Unlisted review copy. It is not linked from the site, not in the sitemap, and asks search engines not to index it. Figures checked 20 December 2026. <a href="index.html">All drafts</a>.</p></div>
 
+<div class="callout"><p class="callout-title">The short version</p>
+<ul>
+<li><span class="label label-fact">Fact</span> In the ICC documents we read, no step of Europe’s route to 2028 uses the T20I rankings. Results at the 2027 regional final and the 2028 Global Qualifier decide it.<sup>[1][7][14]</sup> Rankings picked only three of the 12 automatic places, at a cut-off on 9 March 2026.<sup>[18]</sup></li>
+<li><span class="label label-calc">Calc</span> A team’s rating is its points divided by its weighted match count. For Italy (15 weighted matches) one result moves the rating by up to about 6 points. For Austria (66) the most is about 1.3.</li>
+<li><span class="label label-calc">Calc</span> Against a team 40 or more points above you, a win adds 90 points to your total and a loss costs 10. Against one 40 or more below, a win adds 10 and a loss costs 90. Ambition is cheap; padding is not.</li>
+<li><span class="label label-calc">Calc</span> On 1 May 2027 old matches lose weight. If Italy plays nothing before then, its weighted matches fall from 15 to 7.5.</li>
+<li><span class="label label-view">View</span> For the rating alone, ambitious fixtures are the cheap option. Whether they also help a team qualify is a separate question the formula cannot answer. The planner at the end tests the rating side of a season.</li>
+</ul></div>
 
 <p>For most European teams the World Cup qualifying ladder has three rungs: a sub-regional event, a regional final, then a global qualifier. Teams that played the previous World Cup usually skip the first rung. Each step has room for only one or two teams, and that is why so many European sides with good records never get near a World Cup.<sup>[1][2][3]</sup></p>
-<details class="method"><summary>How to read this piece</summary><p><span class="label label-fact">Fact</span> marks a sourced statement, <span class="label label-calc">Calc</span> our arithmetic and <span class="label label-view">View</span> our interpretation. Match records are from Cricsheet (queried 7–8 December 2026); event formats are from ICC releases and the sources listed.</p></details>
+<details class="method"><summary>How to read this piece</summary><p><span class="label label-fact">Fact</span> marks a sourced statement, <span class="label label-calc">Calc</span> our arithmetic and <span class="label label-view">View</span> our interpretation. Match records are from Cricsheet (queried 7–8 and 20 December 2026); event formats are from ICC releases and the sources listed. Rankings are the ICC table as copied on Wikipedia, dated 25 October 2026.</p></details>
 
 <h2>The ladder for 2028</h2>
-<p><span class="label label-fact">Fact</span> The ICC announced the Europe pathway in December 2025: 30 nations across three sub-regional qualifiers in 2026, hosted by Cyprus, Denmark and Finland, feeding a Europe regional final in 2027 and then the global qualifier.<sup>[1][2]</sup></p>
+<p><span class="label label-fact">Fact</span> The ICC announced the Europe pathway in December 2025: 30 nations were drawn into three sub-regional qualifiers in 2026, hosted by Cyprus, Denmark and Finland, feeding a Europe regional final in 2027 and then a global qualifier. England, Ireland, Italy and the Netherlands, as 2026 World Cup sides, entered at a later stage.<sup>[1][2]</sup></p>
 <ul>
-<li><strong>Qualifier A, Cyprus, 16–23 May 2026</strong> (10 teams, including Austria, Jersey and Guernsey). Jersey were the first team through.<sup>[2][4]</sup></li>
-<li><strong>Qualifier B, Denmark, 8–14 July 2026</strong> (Belgium, Denmark, Estonia, Gibraltar, Hungary, Norway, Romania, Serbia, Türkiye). Denmark won unbeaten, beating Romania by six runs in the final.<sup>[4][5]</sup></li>
-<li><strong>Qualifier C, Finland, 14–21 August 2026</strong> (Bulgaria, Czechia, Finland, Germany, Greece, Isle of Man, Israel, Luxembourg, Portugal, Spain). Portugal beat Spain in the final.<sup>[3][6]</sup></li>
+<li><strong>Qualifier A, Cyprus, 16–23 May 2026</strong> (10 teams, including Austria, Jersey and Guernsey). Jersey beat Guernsey by four wickets in the final and were the first team through.<sup>[2][4][23]</sup></li>
+<li><strong>Qualifier B, Denmark, 8–14 July 2026.</strong> Ten teams were drawn, but Scotland did not play (see below). The nine who did were Belgium, Denmark, Estonia, Gibraltar, Hungary, Norway, Romania, Serbia and Türkiye. Denmark won unbeaten, beating Romania by six runs in the final.<sup>[1][4][5]</sup></li>
+<li><strong>Qualifier C, Finland, 14–21 August 2026</strong> (Bulgaria, Czechia, Finland, Germany, Greece, Isle of Man, Israel, Luxembourg, Portugal, Spain). Portugal beat Spain by 57 runs in the final.<sup>[3][6]</sup></li>
 </ul>
-<p><span class="label label-fact">Fact</span> The 2027 regional final will feature Denmark, Jersey, Guernsey, Portugal, Spain and Scotland. Scotland were originally drawn in Qualifier B but received a bye to the regional final after replacing Bangladesh at the 2026 World Cup.<sup>[5][7]</sup></p>
+<p><span class="label label-fact">Fact</span> The 2027 regional final will feature Denmark, Jersey, Guernsey, Portugal, Spain and Scotland. Scotland were drawn into Qualifier B but go straight to the regional final: the ICC cites exceptional circumstances after Bangladesh withdrew from the 2026 World Cup.<sup>[5][7]</sup></p>
 <p><span class="label label-fact">Fact</span> ICC releases before the events said only the winner of each sub-regional qualifier would progress. On 27 August 2026 the Guernsey Press reported that, after an ICC review of the European pathway, Guernsey would join Jersey; the runners-up of Qualifiers A and C (Guernsey and Spain) therefore advanced, while Qualifier B’s runner-up, Romania, did not. We found no ICC statement giving the reason.<sup>[2][3][13]</sup></p>
-<p><span class="label label-fact">Fact</span> The 2027 regional final carries two places to a 16-team Global Qualifier in early 2028, played in four groups of four, from which the semi-finalists qualify for the World Cup. Italy and the Netherlands, as 2026 World Cup sides, go straight to the Global Qualifier. The host and dates of the regional final had not been announced when we checked.<sup>[7][14]</sup></p>
+<p><span class="label label-fact">Fact</span> The regional final carries two places to the Global Qualifier. That event has 16 teams and 31 matches in early 2028, in four groups of four followed by quarter-finals, semi-finals and a final. Eight teams enter directly because they played the 2026 World Cup without qualifying automatically: Canada, Italy, Namibia, Nepal, the Netherlands, Oman, the UAE and the USA. Eight more come from regional events, two of them from Europe. The host and dates of the regional final, and the host of the Global Qualifier, had not been announced when we checked.<sup>[7][14]</sup></p>
+<p><span class="label label-fact">Fact</span> Eight teams reach the World Cup from the Global Qualifier. The four semi-finalists qualify. The highest-placed team from each of five regions, Europe included, also qualifies if it meets “minimum performance criteria” that the ICC has not defined. If a region’s best team finishes 9th to 12th, it takes the place of the lowest-placed top-eight team that is not a regional leader. Any places left go to the best losing quarter-finalists.<sup>[14]</sup></p>
+<p><span class="label label-view">View</span> A European side therefore needs two good events in a row: a top-two finish at the regional final, then a top-eight finish (or a regional-leader place) at the Global Qualifier. Reaching the semi-finals is one way in, but it is not the only way.</p>
 
 <h2>The last two cycles</h2>
-<p><span class="label label-fact">Fact</span> <strong>For 2024:</strong> the winners of the three 2022 sub-regional events (Italy, Austria and Denmark) joined Jersey and Germany, who went straight to the regional final because they had played the 2022 global qualifiers after coming through the 2021 European event in Spain, and Ireland and Scotland, at the 2023 regional final in Edinburgh. Scotland and Ireland took the two World Cup places.<sup>[8][9]</sup></p>
+<p><span class="label label-fact">Fact</span> <strong>For 2024:</strong> the winners of the three 2022 sub-regional events (Italy, Austria and Denmark) joined Jersey and Germany, who went straight to the regional final because they had played the 2022 global qualifiers after coming through the 2021 European event in Spain. Ireland and Scotland also entered, having failed to qualify directly. At the 2023 regional final in Edinburgh, Scotland won all six matches and Ireland finished second; they took the two World Cup places.<sup>[8][9][24]</sup></p>
 <p><span class="label label-fact">Fact</span> <strong>For 2026:</strong> Italy won the 2024 sub-regional event in Rome, and Jersey and Guernsey came through the other two. At the 2025 regional final in the Netherlands, the Netherlands (6 points) and Italy (5) qualified; Italy edged Jersey, also on 5, on net run rate.<sup>[10][11][15]</sup></p>
 
 <h2>Our six teams on the ladder</h2>
@@ -74,11 +100,119 @@
 <ol>
 <li><strong>One or two places per event.</strong> A team can win four of five and go home. Belgium (4–1 in 2022), Austria (4–1 in 2024) and Spain (unbeaten in 2024) all did.</li>
 <li><strong>The step up is steep.</strong> At regional finals the opponents include Scotland, Ireland, the Netherlands, Jersey and Guernsey. Austria lost there by 166 and 128 runs in 2023.</li>
-<li><strong>Byes protect the established.</strong> Teams that played the last World Cup enter late, so a newcomer must come through at least two events, a year apart, to reach the global stage.</li>
+<li><strong>Byes protect the established.</strong> Teams that played the last World Cup enter late, so a newcomer must come through a sub-regional event, a regional final a year later, and then do well at the Global Qualifier.</li>
 </ol>
 <p><span class="label label-view">View</span> Italy’s route shows what it takes: back-to-back sub-regional wins without dropping a game, then wins over Jersey, Denmark, Germany, Guernsey and Scotland at regional finals. For Denmark and Spain the 2027 regional final is the next test.</p>
 
+<h2>What the rankings decide, and what they do not</h2>
+<p><span class="label label-fact">Fact</span> In the ICC documents we read, entry to the three sub-regional events, the byes, the regional-final places and the Global Qualifier berths are set by results and by who played the 2026 World Cup. None of them is set by the T20I rankings.<sup>[1][7][14]</sup></p>
+<p><span class="label label-fact">Fact</span> The rankings did decide the last three of the 12 automatic places for 2028. They went to the three highest-ranked teams not already in at a cut-off on 9 March 2026, the day after the final: Bangladesh, Afghanistan and Ireland.<sup>[18]</sup> Ireland, the only European side among them, is 11th with a rating of 205. The Netherlands (15th, 180) and Scotland (17th, 179) follow, and Italy, the best of our six, is 23rd on 133.<sup>[19]</sup></p>
+<p><span class="label label-view">View</span> For a middle-tier European team, then, the rankings are a scoreboard, not a route. We found no ICC statement on whether the rankings will seed the Global Qualifier groups or set places in the next cycle. If they do, a few rating points could decide who meets whom, so the rating is worth protecting. That is unconfirmed, and the ICC should be asked.</p>
+<p><span class="label label-view">View</span> It also means that planning for qualification and planning for the rankings are separate jobs, even though they draw on the same matches. Every qualifier and regional-final match is rated like any other T20I.<sup>[19]</sup> The sections below deal with the rating side only.</p>
+
+<h2>How the ICC rating works</h2>
+<p><span class="label label-fact">Fact</span> The method was devised by David Kendix. A team’s rating is its points divided by its matches, rounded to the nearest whole number, and the table is ordered by rating.<sup>[20]</sup> Every T20I is rated on its own. A bilateral series gets no bonus, and the margin of victory plays no part.<sup>[19][21][22]</sup></p>
+<p><span class="label label-fact">Fact</span> What a match earns depends only on the two ratings just before it and the result.<sup>[19][22]</sup></p>
+<div class="table-wrap"><table><thead><tr><th>Rating gap before the match</th><th>Win</th><th>Tie</th><th>Loss</th></tr></thead><tbody><tr><td>Under 40 points</td><td>Opponent’s rating + 50</td><td>Opponent’s rating</td><td>Opponent’s rating − 50</td></tr><tr><td>40 or more, you are the stronger side</td><td>Your rating + 10</td><td>Your rating − 40</td><td>Your rating − 90</td></tr><tr><td>40 or more, you are the weaker side</td><td>Your rating + 90</td><td>Your rating + 40</td><td>Your rating − 10</td></tr></tbody></table></div>
+<p><span class="label label-calc">Calc</span> The three rows collapse into one rule: <strong>points = your rating + the rating gap (capped at 40 either way) + 50 for a win, 0 for a tie, or −50 for a loss</strong>. We checked that the rule reproduces the table above, that the two teams’ points always add up to their combined ratings before the match, and that the rule has no jump at a gap of 40.</p>
+<p><span class="label label-calc">Calc</span> <strong>A worked example, not a real fixture.</strong> Denmark (84; 20 weighted matches, 1,682 points) play Jersey (118; 21 matches, 2,484 points). The gap is 34, so the first row applies. If Denmark win they earn 118 + 50 = 168 points and Jersey earn 84 − 50 = 34. Denmark’s rating becomes (1,682 + 168) ÷ 21 = 88.1 (+4.0); Jersey’s becomes (2,484 + 34) ÷ 22 = 114.5 (−3.8). If Denmark lose they earn 68 points and drop to 83.3 (−0.8), while Jersey rise to 119.0 (+0.7).</p>
+<p><span class="label label-fact">Fact</span> Only about the last three to four years count. Matches since the May before last count in full, and those from the 24 months before that count at half weight, both in the match count and in the points. The ICC updates the tables around 1 May each year, so old results change weight overnight.<sup>[19][20][21]</sup></p>
+<p><span class="label label-calc">Calc</span> We tested this on the six teams. Counting our match list in full since 1 May 2025 and at half weight from 1 May 2023 reproduces the ICC table’s “Matches” column for Italy, Denmark and Luxembourg exactly, and lands within one match for Spain and Belgium and within two for Austria. The ICC’s match counts are therefore weighted counts, not raw ones.<sup>[12][19]</sup></p>
+<div class="table-wrap"><table><thead><tr><th>Team</th><th class="num">Matches since 1 May 2025 (full weight)</th><th class="num">1 May 2023 to 30 Apr 2025 (half weight)</th><th class="num">Our weighted count</th><th class="num">ICC table</th></tr></thead><tbody><tr><td>Italy</td><td class="num">10</td><td class="num">10</td><td class="num">15</td><td class="num">15</td></tr><tr><td>Denmark</td><td class="num">12</td><td class="num">16</td><td class="num">20</td><td class="num">20</td></tr><tr><td>Luxembourg</td><td class="num">15</td><td class="num">18</td><td class="num">24</td><td class="num">24</td></tr><tr><td>Spain</td><td class="num">10</td><td class="num">11</td><td class="num">15.5</td><td class="num">16</td></tr><tr><td>Belgium</td><td class="num">22</td><td class="num">21</td><td class="num">32.5</td><td class="num">33</td></tr><tr><td>Austria</td><td class="num">56</td><td class="num">23</td><td class="num">67.5</td><td class="num">66</td></tr></tbody></table></div>
+<p><span class="label label-fact">Fact</span> Wikipedia says a team needs at least eight T20Is in the previous three to four years to stay in the table.<sup>[19]</sup> The ICC pages we read do not state a minimum.</p>
+
+<h2>How places go up and down</h2>
+<p><span class="label label-view">View</span> A team’s rank can change in four ways, and only the first is in its own hands.</p>
+<ol>
+<li><strong>Its own results.</strong> Each match adds points and one match to the count, so the rating moves by (points earned − current rating) ÷ (weighted matches + 1).</li>
+<li><strong>Its opponent.</strong> The other side takes the mirror-image result, so a win over a neighbour also pushes that neighbour down.</li>
+<li><strong>Everyone else’s matches.</strong> Your rating is fixed until you play, but your rank is not. Teams near you pass you as they win and lose. Bahrain and Singapore, for example, have played since the 25 October table, so ranks near Jersey and Austria may already differ.</li>
+<li><strong>The May update.</strong> Old matches lose weight whether or not anyone plays.</li>
+</ol>
+<p><span class="label label-calc">Calc</span> Where Europe sits in the table dated 25 October 2026:</p>
+<div class="table-wrap"><table><thead><tr><th class="num">ICC rank</th><th>Team</th><th class="num">Rating</th><th class="num">Weighted matches</th><th class="num">Points</th></tr></thead><tbody><tr><td class="num">11</td><td>Ireland</td><td class="num">204.9</td><td class="num">29</td><td class="num">5,942</td></tr><tr><td class="num">15</td><td>Netherlands</td><td class="num">179.6</td><td class="num">24</td><td class="num">4,311</td></tr><tr><td class="num">17</td><td>Scotland</td><td class="num">179.0</td><td class="num">23</td><td class="num">4,116</td></tr><tr><td class="num">23</td><td>Italy</td><td class="num">132.5</td><td class="num">15</td><td class="num">1,988</td></tr><tr><td class="num">27</td><td>Spain</td><td class="num">122.6</td><td class="num">16</td><td class="num">1,961</td></tr><tr><td class="num">29</td><td>Jersey</td><td class="num">118.3</td><td class="num">21</td><td class="num">2,484</td></tr><tr><td class="num">35</td><td>Portugal</td><td class="num">90.2</td><td class="num">28</td><td class="num">2,525</td></tr><tr><td class="num">36</td><td>Guernsey</td><td class="num">84.5</td><td class="num">24</td><td class="num">2,028</td></tr><tr><td class="num">37</td><td>Denmark</td><td class="num">84.1</td><td class="num">20</td><td class="num">1,682</td></tr><tr><td class="num">38</td><td>Germany</td><td class="num">82.9</td><td class="num">30</td><td class="num">2,488</td></tr><tr><td class="num">43</td><td>Austria</td><td class="num">65.0</td><td class="num">66</td><td class="num">4,293</td></tr><tr><td class="num">44</td><td>Sweden</td><td class="num">59.8</td><td class="num">36</td><td class="num">2,151</td></tr><tr><td class="num">45</td><td>Belgium</td><td class="num">58.3</td><td class="num">33</td><td class="num">1,923</td></tr><tr><td class="num">46</td><td>Finland</td><td class="num">56.0</td><td class="num">29</td><td class="num">1,623</td></tr><tr><td class="num">47</td><td>Norway</td><td class="num">55.7</td><td class="num">36</td><td class="num">2,006</td></tr><tr><td class="num">49</td><td>France</td><td class="num">50.1</td><td class="num">35</td><td class="num">1,753</td></tr><tr><td class="num">50</td><td>Romania</td><td class="num">49.6</td><td class="num">43</td><td class="num">2,134</td></tr><tr><td class="num">51</td><td>Switzerland</td><td class="num">48.5</td><td class="num">26</td><td class="num">1,260</td></tr><tr><td class="num">57</td><td>Isle of Man</td><td class="num">42.6</td><td class="num">12</td><td class="num">511</td></tr><tr><td class="num">78</td><td>Luxembourg</td><td class="num">17.1</td><td class="num">24</td><td class="num">410</td></tr></tbody></table></div>
+<p><span class="label label-calc">Calc</span> The ladder is dense in places and empty in others, which decides how many places a rating point buys.</p>
+<div class="table-wrap"><table><thead><tr><th>Team</th><th class="num">Rank</th><th class="num">Rating</th><th>Next above (gap)</th><th>Third above (gap)</th><th>Next below (gap)</th></tr></thead><tbody><tr><td>Italy</td><td class="num">23</td><td class="num">132.5</td><td>Papua New Guinea (+4.6)</td><td>Canada (+16.1)</td><td>Hong Kong (−2.5)</td></tr><tr><td>Spain</td><td class="num">27</td><td class="num">122.6</td><td>Kuwait (+2.0)</td><td>Hong Kong (+7.5)</td><td>Qatar (−2.4)</td></tr><tr><td>Denmark</td><td class="num">37</td><td class="num">84.1</td><td>Guernsey (+0.4)</td><td>Tanzania (+14.8)</td><td>Germany (−1.2)</td></tr><tr><td>Belgium</td><td class="num">45</td><td class="num">58.3</td><td>Sweden (+1.5)</td><td>Singapore (+12.7)</td><td>Finland (−2.3)</td></tr><tr><td>Austria</td><td class="num">43</td><td class="num">65.0</td><td>Singapore (+5.9)</td><td>Nigeria (+15.5)</td><td>Sweden (−5.3)</td></tr><tr><td>Luxembourg</td><td class="num">78</td><td class="num">17.1</td><td>Mexico (+0.7)</td><td>Bhutan (+3.0)</td><td>Brazil (−0.3)</td></tr><tr><td>Portugal</td><td class="num">35</td><td class="num">90.2</td><td>Tanzania (+8.7)</td><td>Bermuda (+22.9)</td><td>Guernsey (−5.7)</td></tr><tr><td>Guernsey</td><td class="num">36</td><td class="num">84.5</td><td>Portugal (+5.7)</td><td>Kenya (+24.2)</td><td>Denmark (−0.4)</td></tr><tr><td>Jersey</td><td class="num">29</td><td class="num">118.3</td><td>Qatar (+1.8)</td><td>Kuwait (+6.3)</td><td>Bahrain (−0.1)</td></tr></tbody></table></div>
+<p><span class="label label-calc">Calc</span> Denmark, Guernsey and Germany are within 1.6 points of each other, so a single match can swap them. Italy is 4.6 points behind Papua New Guinea and 16.1 behind Canada: a good season can gain one place cheaply and the next only at a high price. Luxembourg is within 3 points of 6 teams, so its rank is the most fragile of the six; the nearest European team above, Estonia, is 7.3 clear.</p>
+
+<h2>What one match is worth</h2>
+<p><span class="label label-calc">Calc</span> The gap rule has a consequence that matters for planning. A win over a much weaker team earns almost nothing, and a loss to one costs a great deal. A loss to a much stronger team costs almost nothing, and a win over one earns a great deal. This table shows the points against your own rating, for a team rated 100, and the win rate needed to stand still.</p>
+<div class="table-wrap"><table><thead><tr><th>Opponent’s rating</th><th class="num">Points a win earns, relative to your rating</th><th class="num">Points a loss earns, relative to your rating</th><th class="num">Win rate to stand still</th></tr></thead><tbody><tr><td>40 or more below you</td><td class="num">+10</td><td class="num">−90</td><td class="num">90%</td></tr><tr><td>30 below</td><td class="num">+20</td><td class="num">−80</td><td class="num">80%</td></tr><tr><td>20 below</td><td class="num">+30</td><td class="num">−70</td><td class="num">70%</td></tr><tr><td>10 below</td><td class="num">+40</td><td class="num">−60</td><td class="num">60%</td></tr><tr><td>Level</td><td class="num">+50</td><td class="num">−50</td><td class="num">50%</td></tr><tr><td>10 above</td><td class="num">+60</td><td class="num">−40</td><td class="num">40%</td></tr><tr><td>20 above</td><td class="num">+70</td><td class="num">−30</td><td class="num">30%</td></tr><tr><td>30 above</td><td class="num">+80</td><td class="num">−20</td><td class="num">20%</td></tr><tr><td>40 or more above you</td><td class="num">+90</td><td class="num">−10</td><td class="num">10%</td></tr></tbody></table></div>
+<p><span class="label label-calc">Calc</span> Points are not rating. The effect on the rating is divided by the match count, so the same result moves a small team much further. The table shows win and loss against three kinds of opponent.</p>
+<div class="table-wrap"><table><thead><tr><th>Team</th><th class="num">Rank</th><th class="num">Rating</th><th class="num">Weighted matches</th><th class="num">Win / loss v level opponent</th><th class="num">Win / loss v 40+ above</th><th class="num">Win / loss v 40+ below</th></tr></thead><tbody><tr><td>Italy</td><td class="num">23</td><td class="num">132.5</td><td class="num">15</td><td class="num">+3.1 / −3.1</td><td class="num">+5.6 / −0.6</td><td class="num">+0.6 / −5.6</td></tr><tr><td>Spain</td><td class="num">27</td><td class="num">122.6</td><td class="num">16</td><td class="num">+2.9 / −2.9</td><td class="num">+5.3 / −0.6</td><td class="num">+0.6 / −5.3</td></tr><tr><td>Denmark</td><td class="num">37</td><td class="num">84.1</td><td class="num">20</td><td class="num">+2.4 / −2.4</td><td class="num">+4.3 / −0.5</td><td class="num">+0.5 / −4.3</td></tr><tr><td>Belgium</td><td class="num">45</td><td class="num">58.3</td><td class="num">33</td><td class="num">+1.5 / −1.5</td><td class="num">+2.6 / −0.3</td><td class="num">+0.3 / −2.6</td></tr><tr><td>Austria</td><td class="num">43</td><td class="num">65.0</td><td class="num">66</td><td class="num">+0.7 / −0.7</td><td class="num">+1.3 / −0.1</td><td class="num">+0.1 / −1.3</td></tr><tr><td>Luxembourg</td><td class="num">78</td><td class="num">17.1</td><td class="num">24</td><td class="num">+2.0 / −2.0</td><td class="num">+3.6 / −0.4</td><td class="num">+0.4 / −3.6</td></tr></tbody></table></div>
+<p><span class="label label-calc">Calc</span> An example: if Italy lost to Austria it would fall from 132.5 to 126.9 and from 23rd to 24th. If Austria beat Italy, Austria would gain only +1.3, to 66.4, and stay 43rd. The same result is a setback for one side and a footnote for the other.</p>
+
+<h2>The May 2027 update</h2>
+<p><span class="label label-calc">Calc</span> Applying the same rule to 1 May 2027, matches from 1 May 2025 to 30 April 2026 drop to half weight and matches before 1 May 2024 drop out. In our data none of the six has played since 21 August 2026.<sup>[12]</sup> If that stays true, their weighted match counts change as follows.</p>
+<div class="table-wrap"><table><thead><tr><th>Team</th><th class="num">Weighted matches now</th><th class="num">Matches dropping to half weight</th><th class="num">Matches dropping out</th><th class="num">Weighted matches after 1 May 2027 (no new matches)</th><th>Last match played</th></tr></thead><tbody><tr><td>Italy</td><td class="num">15</td><td class="num">10</td><td class="num">5</td><td class="num">7.5</td><td>19 Feb 2026</td></tr><tr><td>Denmark</td><td class="num">20</td><td class="num">3</td><td class="num">10</td><td class="num">13.5</td><td>14 Jul 2026</td></tr><tr><td>Luxembourg</td><td class="num">24</td><td class="num">7</td><td class="num">13</td><td class="num">14</td><td>20 Aug 2026</td></tr><tr><td>Spain</td><td class="num">16</td><td class="num">5</td><td class="num">2</td><td class="num">12</td><td>21 Aug 2026</td></tr><tr><td>Belgium</td><td class="num">33</td><td class="num">13</td><td class="num">4</td><td class="num">24</td><td>14 Jul 2026</td></tr><tr><td>Austria</td><td class="num">66</td><td class="num">34</td><td class="num">10</td><td class="num">45.5</td><td>30 Jul 2026</td></tr></tbody></table></div>
+<p><span class="label label-view">View</span> We cannot say what happens to the ratings themselves. That depends on the points each of those matches earned, and the ICC does not publish them match by match. We can say what it does to volatility. Italy’s last match was in February 2026, so its count falls to 7.5. One result after that would move its rating by up to about 11 points, against about 6 today.</p>
+<p><span class="label label-view">View</span> The timing of a match matters too. By the rule above, a match played in July 2027 counts in full until the May 2029 update, and a match played in December 2026 only until May 2028. In our match list, 283 of the 337 team-matches the six teams have played since 2021 fall between May and September, just after the update date. Their results therefore keep full weight for close to two years.</p>
+
+<h2>Planning a season: scenarios</h2>
+<p><span class="label label-view">View</span> Four rules follow from the arithmetic. They apply to ratings, and ratings are not what decides qualification.</p>
+<ol>
+<li><strong>Play up.</strong> Opponents 20 to 40 points above you pay the most per win, and a loss costs little.</li>
+<li><strong>Beware the soft series.</strong> Against a side 40 or more points below, you must win 90% of matches to hold your rating.</li>
+<li><strong>Close opponents are a gamble.</strong> Against a level side, wins and losses are worth the same, so only your win rate matters.</li>
+<li><strong>Volume cuts volatility.</strong> More weighted matches mean each result counts for less. Teams with few matches gain and lose fastest.</li>
+</ol>
+<h3>Scenario 1: the 2027 regional final</h3>
+<p><span class="label label-calc">Calc</span> Six teams are in the regional final, and we assume a round robin of five matches each, as the 2025 final was; the format has not been announced. We assume each team beats the lowest-rated opponents first, plays the strongest opponent first, and holds every other team’s rating at its current value. This is not a forecast of results. The planner’s default season for Denmark is the 3–2 row.</p>
+<div class="table-wrap"><table><thead><tr><th>Wins–losses</th><th class="num">Denmark rating</th><th class="num">Denmark rank</th><th class="num">Spain rating</th><th class="num">Spain rank</th><th class="num">Portugal rating</th><th class="num">Portugal rank</th></tr></thead><tbody><tr><td><em>Start</em></td><td class="num"><em>84.1</em></td><td class="num"><em>37</em></td><td class="num"><em>122.6</em></td><td class="num"><em>27</em></td><td class="num"><em>90.2</em></td><td class="num"><em>35</em></td></tr><tr><td>5–0</td><td class="num">98.9 (+14.8)</td><td class="num">35</td><td class="num">131.6 (+9.0)</td><td class="num">24</td><td class="num">100.4 (+10.3)</td><td class="num">34</td></tr><tr><td>4–1</td><td class="num">94.9 (+10.8)</td><td class="num">35</td><td class="num">126.3 (+3.8)</td><td class="num">25</td><td class="num">97.4 (+7.2)</td><td class="num">35</td></tr><tr><td>3–2</td><td class="num">90.9 (+6.8)</td><td class="num">35</td><td class="num">121.5 (−1.1)</td><td class="num">27</td><td class="num">94.4 (+4.2)</td><td class="num">35</td></tr><tr><td>2–3</td><td class="num">86.9 (+2.8)</td><td class="num">36</td><td class="num">116.7 (−5.9)</td><td class="num">30</td><td class="num">91.4 (+1.2)</td><td class="num">35</td></tr><tr><td>1–4</td><td class="num">82.9 (−1.2)</td><td class="num">37</td><td class="num">111.9 (−10.6)</td><td class="num">32</td><td class="num">88.3 (−1.9)</td><td class="num">35</td></tr><tr><td>0–5</td><td class="num">78.9 (−5.2)</td><td class="num">40</td><td class="num">107.2 (−15.4)</td><td class="num">33</td><td class="num">85.3 (−4.9)</td><td class="num">37</td></tr></tbody></table></div>
+<p><span class="label label-calc">Calc</span> Denmark gain the most from a good week, but even a 5–0 lifts them only to 98.87 and 35th, 0.03 points behind Tanzania on 98.90. Spain can win three of five and still lose rating (−1.1): in this setup the two defeats come against Jersey, rated 118, and Scotland, and the Jersey loss alone costs about 54 points against Spain’s own rating. Spain’s rank swings from 24th to 33rd across the table because it has only 16 weighted matches.</p>
+<h3>Scenario 2: a six-match bilateral for Belgium</h3>
+<p><span class="label label-calc">Calc</span> Belgium (58.3, 45th, 33 weighted matches) could play six matches against one of three opponents. Results alternate through the series and the opponent’s rating moves too. This is an illustration, not a fixture list.</p>
+<div class="table-wrap"><table><thead><tr><th>Belgium’s result</th><th class="num">v Luxembourg: rating change</th><th class="num">rank</th><th class="num">v Austria: rating change</th><th class="num">rank</th><th class="num">v Denmark: rating change</th><th class="num">rank</th></tr></thead><tbody><tr><td><em>Start</em></td><td class="num"></td><td class="num">45</td><td class="num"></td><td class="num">45</td><td class="num"></td><td class="num">45</td></tr><tr><td>6–0</td><td class="num">+1.6</td><td class="num">44</td><td class="num">+8.4</td><td class="num">43</td><td class="num">+10.5</td><td class="num">42</td></tr><tr><td>4–2</td><td class="num">−3.4</td><td class="num">47</td><td class="num">+3.5</td><td class="num">44</td><td class="num">+5.9</td><td class="num">44</td></tr><tr><td>3–3</td><td class="num">−5.9</td><td class="num">48</td><td class="num">+1.0</td><td class="num">45</td><td class="num">+3.4</td><td class="num">44</td></tr><tr><td>2–4</td><td class="num">−8.1</td><td class="num">48</td><td class="num">−1.5</td><td class="num">45</td><td class="num">+1.3</td><td class="num">45</td></tr><tr><td>0–6</td><td class="num">−12.8</td><td class="num">52</td><td class="num">−6.4</td><td class="num">48</td><td class="num">−3.3</td><td class="num">47</td></tr></tbody></table></div>
+<p><span class="label label-calc">Calc</span> Luxembourg are 41.2 points below Belgium, so the gap is capped: a win earns +10 and a loss costs 90. Belgium would win 6–0 and gain only +1.6; a 4–2 win loses 3.4 points. Austria and Denmark are 6.8 and 25.8 above, so a 3–3 split with Denmark gains +3.4 and even a 2–4 loss gains +1.3.</p>
+<p><span class="label label-view">View</span> If a team’s only aim is rating, the stronger opponent is the better draw, even at a worse record. If the aim is development, match practice and a win at home also count for something the formula does not measure. The right choice depends on the goal, and the planner below is meant to test it.</p>
+
+<h2>Season planner</h2>
+<p>This planner uses the ICC table dated 25 October 2026, the same formula as above, and the same arithmetic as the tables in this article. Everyone else’s rating is held fixed except the opponents you play. Change any result and the numbers update. Nothing you enter leaves your browser.</p>
+<noscript><p><strong>The planner needs JavaScript.</strong></p></noscript>
+<div class="planner" id="planner">
+<h3>1. A series between two teams</h3>
+<p>Pick two teams and a series length. The table shows every possible score. The default is the 35th-ranked team against the 25th.</p>
+<div class="pl-controls">
+<label>Team A<select id="pl-a"></select></label>
+<label>Team B<select id="pl-b"></select></label>
+<label>Matches<input id="pl-n" type="number" min="1" max="9" value="5"></label>
+</div>
+<div class="table-wrap" id="pl-grid" aria-live="polite"></div>
+<p class="pl-note" id="pl-grid-note"></p>
+<h3>2. A season for one team</h3>
+<p>Pick your team, add series, and edit individual results. The table gives the points each match earned and the win rate you needed to stand still. The default is Denmark at the regional final.</p>
+<div class="pl-controls">
+<label>Your team<select id="sb-team"></select></label>
+<label>Opponent<select id="sb-opp"></select></label>
+<label>Matches<input id="sb-n" type="number" min="1" max="20" value="3"></label>
+<label>Wins<input id="sb-w" type="number" min="0" max="20" value="1"></label>
+<label>Ties<input id="sb-t" type="number" min="0" max="20" value="0"></label>
+<button type="button" class="button" id="sb-add">Add series</button>
+<button type="button" class="button" id="sb-clear">Clear</button>
+</div>
+<div class="table-wrap" id="sb-rows" aria-live="polite"></div>
+<p class="pl-summary" id="sb-summary" aria-live="polite"></p>
+<div class="table-wrap" id="sb-ladder"></div>
+<details class="method"><summary>Use a newer ICC table</summary>
+<p>The ICC’s rankings page is built by script, so we could not read it directly. To use today’s figures, copy the table from the ICC site and paste it here, one team per line with matches, points and rating.</p>
+<label>Pasted table<textarea id="pl-paste" placeholder="1 England 41 11,021 269"></textarea></label>
+<div class="pl-controls"><button type="button" class="button" id="pl-use">Use this table</button><button type="button" class="button" id="pl-reset">Back to 25 October 2026</button></div>
+<p class="pl-status" id="pl-status" aria-live="polite"></p>
+</details>
+</div>
+
+<details class="method warn"><summary>Limits of this piece</summary>
+<ul>
+<li>The rankings table is a Wikipedia copy of the ICC table, dated 25 October 2026. The ICC’s own page loads empty for our tools. Some teams have played since, so ranks near Jersey, Austria and Singapore may differ. None of the six has played since 21 August 2026, so their ratings should stand.</li>
+<li>The ICC pages we read describe the method but do not print the points table. We took it from Wikipedia and checked it against Omni Calculator, an independent source.<sup>[19][20][22]</sup> We could not check the update step against a before-and-after ICC snapshot.</li>
+<li>Two rows in the source table (Argentina and Cambodia) do not reconcile points and matches. We used the printed rating for them. That swaps two ranks near 60th and does not affect any European team.</li>
+<li>The planner holds other teams’ ratings fixed, ignores the May update, and has no option for abandoned matches, because we did not find how the ICC treats them. Within a series, the order of results changes the outcome by up to about 1.2 points over five matches. The planner applies results in the order shown.</li>
+<li>The scenarios are arithmetic on current ratings, not predictions. The format of the 2027 regional final has not been announced.</li>
+<li>Our weighted match counts come from Cricsheet and ESPNcricinfo match lists from 1 January 2021. They reproduce the ICC’s counts to within 1.5 matches, and Austria’s is the furthest off.</li>
+</ul></details>
+
 <section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol>
+
 <li>ICC, “ICC announce ICC Men’s T20 World Cup 2028 Europe pathway events for 2026”, Dec 2025. <a href="https://www.icc-cricket.com/media-releases/icc-announce-icc-men-s-t20-world-cup-2028-europe-pathway-events-for-2026" rel="noopener noreferrer">icc-cricket.com</a></li>
 <li>ICC, “Fixtures confirmed for … Europe Sub-Regional Qualifier A in Cyprus”, 2026. <a href="https://www.icc-cricket.com/media-releases/fixtures-confirmed-for-icc-men-s-t20-world-cup-europe-sub-regional-qualifier-a-in-cyprus-x8671" rel="noopener noreferrer">icc-cricket.com</a></li>
 <li>ICC, “Finland set to host final … Europe Sub-Regional Qualifier”, Aug 2026. <a href="https://www.icc-cricket.com/media-releases/finland-set-to-host-final-icc-men-s-t20-world-cup-europe-sub-regional-qualifier" rel="noopener noreferrer">icc-cricket.com</a></li>
@@ -90,14 +224,202 @@
 <li>ESPNcricinfo, “Ireland and Scotland seal their place in 2024 Men’s T20 World Cup”, July 2023. <a href="https://espncricinfo.com/story/europe-region-qualifier-ireland-scotland-qualify-for-2024-men-s-t20-world-cup-1389593" rel="noopener noreferrer">espncricinfo.com</a></li>
 <li>ICC, “Italy and the Netherlands qualify for the ICC Men’s T20 World Cup 2026”, July 2025. <a href="https://www.icc-cricket.com/media-releases/italy-and-the-netherlands-qualify-for-the-icc-men-s-t20-world-cup-2026" rel="noopener noreferrer">icc-cricket.com</a></li>
 <li>Guernsey Press, “Inter-Insular rivals will both be heading to Cyprus”, 15 Dec 2025. <a href="https://guernseypress.com/sport/2025/12/15/inter-insular-rivals-will-both-be-heading-to-cyprus" rel="noopener noreferrer">guernseypress.com</a></li>
-<li>Cricsheet, ball-by-ball men’s T20I data, 1 Jan 2021 to Aug 2026, queried 7–8 Dec 2026 via our data tool. <a href="https://cricsheet.org/" rel="noopener noreferrer">cricsheet.org</a></li>
+<li>Cricsheet, ball-by-ball men’s T20I data, 1 Jan 2021 to Aug 2026, queried 7–8 and 20 Dec 2026 via our data tool. <a href="https://cricsheet.org/" rel="noopener noreferrer">cricsheet.org</a></li>
 <li>Guernsey Press, “Guernsey will play World Cup qualifier after pathway review”, 27 Aug 2026. <a href="https://guernseypress.com/sport/2026/08/27/guernsey-will-play-world-cup-qualifier-after-pathway-review" rel="noopener noreferrer">guernseypress.com</a></li>
 <li>ICC, “The road to 2028 T20 World Cups takes shape”, 15 Nov 2026. <a href="https://www.icc-cricket.com/news/the-road-to-2028-t20-world-cups-takes-shape" rel="noopener noreferrer">icc-cricket.com</a></li>
 <li>Wikipedia, “2025 Men’s T20 World Cup Europe Regional Final” (points table). <a href="https://en.wikipedia.org/wiki/2025_Men%27s_T20_World_Cup_Europe_Regional_Final" rel="noopener noreferrer">en.wikipedia.org</a></li>
 <li>ESPNcricinfo, Statsguru and match-results-by-year pages, men’s T20Is from 1 Jan 2021, accessed 8 Dec 2026. <a href="https://stats.espncricinfo.com/ci/engine/stats/index.html?class=3" rel="noopener noreferrer">stats.espncricinfo.com</a></li>
 <li>Wikipedia, “2024 Men’s T20 World Cup Europe Sub-regional Qualifier C”. <a href="https://en.wikipedia.org/wiki/2024_Men%27s_T20_World_Cup_Europe_Sub-regional_Qualifier_C" rel="noopener noreferrer">en.wikipedia.org</a></li>
+
+<li>ICC, “Super Eights teams lock in ICC Men’s T20 World Cup 2028 spots as qualification details announced”, 2026. <a href="https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/super-eights-teams-lock-in-icc-men-s-t20-world-cup-2028-spots-as-qualification-details-announced" rel="noopener noreferrer">icc-cricket.com</a></li>
+<li>Wikipedia, “ICC Men’s T20I Team Rankings” (points formula, age weighting and the table dated 25 Oct 2026). <a href="https://en.wikipedia.org/wiki/ICC_Men%27s_T20I_Team_Rankings" rel="noopener noreferrer">en.wikipedia.org</a></li>
+<li>ICC, “About the rankings” (method, rating = points ÷ matches, annual update around 1 May). <a href="https://www.icc-cricket.com/rankings/about" rel="noopener noreferrer">icc-cricket.com</a></li>
+<li>ICC, “MRF Tyres ICC Team Rankings” (no special account of bilateral T20I series; 3–4 years of results). <a href="https://www.icc-cricket.com/news/mrf-tyres-icc-team-rankings" rel="noopener noreferrer">icc-cricket.com</a></li>
+<li>Omni Calculator, “ICC T20 rankings calculator” (independent statement of the same match-points rule). <a href="https://omnicalculator.com/sports/icc" rel="noopener noreferrer">omnicalculator.com</a></li>
+<li>Wikipedia, “2026 Men’s T20 World Cup Europe Sub-regional Qualifier A”. <a href="https://en.wikipedia.org/wiki/2026_Men%27s_T20_World_Cup_Europe_Sub-regional_Qualifier_A" rel="noopener noreferrer">en.wikipedia.org</a></li>
+<li>ICC, “Scotland seal spot in ICC Men’s T20 World Cup 2024”, July 2023. <a href="https://www.icc-cricket.com/news/scotland-seal-spot-in-icc-mens-t20-world-cup-2024" rel="noopener noreferrer">icc-cricket.com</a></li>
 </ol></section>
-        </div>
+<script>
+var DATA=[{"name":"England","matches":41,"points":11021,"rating":269},{"name":"India","matches":73,"points":19580,"rating":268},{"name":"Australia","matches":38,"points":9868,"rating":260},{"name":"New Zealand","matches":52,"points":12783,"rating":246},{"name":"South Africa","matches":53,"points":12881,"rating":243},{"name":"Pakistan","matches":62,"points":14883,"rating":241},{"name":"West Indies","matches":60,"points":14155,"rating":236},{"name":"Bangladesh","matches":55,"points":12220,"rating":222},{"name":"Sri Lanka","matches":52,"points":11489,"rating":221},{"name":"Afghanistan","matches":41,"points":8925,"rating":218},{"name":"Ireland","matches":29,"points":5942,"rating":205,"europe":true},{"name":"Zimbabwe","matches":59,"points":11911,"rating":202},{"name":"United States","matches":20,"points":3650,"rating":183},{"name":"Nepal","matches":44,"points":7968,"rating":181},{"name":"Netherlands","matches":24,"points":4311,"rating":180,"europe":true},{"name":"Namibia","matches":41,"points":7358,"rating":179},{"name":"Scotland","matches":23,"points":4116,"rating":179,"europe":true},{"name":"United Arab Emirates","matches":57,"points":9961,"rating":175},{"name":"Oman","matches":44,"points":6698,"rating":152},{"name":"Canada","matches":26,"points":3864,"rating":149},{"name":"Uganda","matches":52,"points":7331,"rating":141},{"name":"Papua New Guinea","matches":20,"points":2743,"rating":137},{"name":"Italy","matches":15,"points":1988,"rating":133,"europe":true},{"name":"Hong Kong","matches":55,"points":7154,"rating":130},{"name":"Malaysia","matches":59,"points":7409,"rating":126},{"name":"Kuwait","matches":35,"points":4360,"rating":125},{"name":"Spain","matches":16,"points":1961,"rating":123,"europe":true},{"name":"Qatar","matches":41,"points":4925,"rating":120},{"name":"Jersey","matches":21,"points":2484,"rating":118,"europe":true},{"name":"Bahrain","matches":71,"points":8393,"rating":118},{"name":"Saudi Arabia","matches":31,"points":3551,"rating":115},{"name":"Bermuda","matches":24,"points":2713,"rating":113},{"name":"Kenya","matches":50,"points":5434,"rating":109},{"name":"Tanzania","matches":30,"points":2967,"rating":99},{"name":"Portugal","matches":28,"points":2525,"rating":90,"europe":true},{"name":"Guernsey","matches":24,"points":2028,"rating":85,"europe":true},{"name":"Denmark","matches":20,"points":1682,"rating":84,"europe":true},{"name":"Germany","matches":30,"points":2488,"rating":83,"europe":true},{"name":"Cayman Islands","matches":28,"points":2295,"rating":82},{"name":"Nigeria","matches":52,"points":4187,"rating":81},{"name":"Japan","matches":40,"points":2931,"rating":73},{"name":"Singapore","matches":36,"points":2555,"rating":71},{"name":"Austria","matches":66,"points":4293,"rating":65,"europe":true},{"name":"Sweden","matches":36,"points":2151,"rating":60,"europe":true},{"name":"Belgium","matches":33,"points":1923,"rating":58,"europe":true},{"name":"Finland","matches":29,"points":1623,"rating":56,"europe":true},{"name":"Norway","matches":36,"points":2006,"rating":56,"europe":true},{"name":"Argentina","matches":14,"points":728,"rating":54,"useRating":true},{"name":"France","matches":35,"points":1753,"rating":50,"europe":true},{"name":"Romania","matches":43,"points":2134,"rating":50,"europe":true},{"name":"Switzerland","matches":26,"points":1260,"rating":48,"europe":true},{"name":"Cook Islands","matches":14,"points":649,"rating":46},{"name":"Rwanda","matches":72,"points":3264,"rating":45},{"name":"Botswana","matches":40,"points":1778,"rating":44},{"name":"Samoa","matches":21,"points":933,"rating":44},{"name":"Malawi","matches":41,"points":1807,"rating":44},{"name":"Isle of Man","matches":12,"points":511,"rating":43,"europe":true},{"name":"Philippines","matches":29,"points":1191,"rating":41},{"name":"Thailand","matches":41,"points":1635,"rating":40},{"name":"Cambodia","matches":29,"points":1435,"rating":38,"useRating":true},{"name":"Bahamas","matches":20,"points":762,"rating":38},{"name":"Cyprus","matches":26,"points":892,"rating":34,"europe":true},{"name":"Czech Republic","matches":21,"points":716,"rating":34,"europe":true},{"name":"Malta","matches":39,"points":1326,"rating":34,"europe":true},{"name":"Indonesia","matches":87,"points":2943,"rating":34},{"name":"Vanuatu","matches":15,"points":491,"rating":33},{"name":"Eswatini","matches":22,"points":713,"rating":32},{"name":"Zambia","matches":21,"points":677,"rating":32},{"name":"South Korea","matches":21,"points":636,"rating":30},{"name":"Ghana","matches":19,"points":571,"rating":30},{"name":"Hungary","matches":35,"points":1014,"rating":29,"europe":true},{"name":"Panama","matches":15,"points":371,"rating":25},{"name":"Estonia","matches":21,"points":513,"rating":24,"europe":true},{"name":"Cameroon","matches":10,"points":213,"rating":21},{"name":"Bhutan","matches":32,"points":642,"rating":20},{"name":"Belize","matches":7,"points":139,"rating":20},{"name":"Mexico","matches":25,"points":445,"rating":18},{"name":"Luxembourg","matches":24,"points":410,"rating":17,"europe":true},{"name":"Brazil","matches":21,"points":353,"rating":17},{"name":"Gibraltar","matches":25,"points":412,"rating":16,"europe":true},{"name":"Mozambique","matches":22,"points":347,"rating":16},{"name":"Israel","matches":12,"points":160,"rating":13,"europe":true},{"name":"Sierra Leone","matches":38,"points":452,"rating":12},{"name":"Maldives","matches":17,"points":167,"rating":10},{"name":"Suriname","matches":10,"points":82,"rating":8},{"name":"Bulgaria","matches":25,"points":202,"rating":8,"europe":true},{"name":"Gambia","matches":8,"points":57,"rating":7},{"name":"Croatia","matches":24,"points":169,"rating":7,"europe":true},{"name":"Seychelles","matches":7,"points":46,"rating":7},{"name":"Serbia","matches":27,"points":112,"rating":4,"europe":true},{"name":"Lesotho","matches":21,"points":80,"rating":4},{"name":"Turkey","matches":17,"points":63,"rating":4,"europe":true},{"name":"Fiji","matches":9,"points":19,"rating":2},{"name":"Myanmar","matches":29,"points":50,"rating":2},{"name":"Timor-Leste","matches":8,"points":0,"rating":0},{"name":"Ivory Coast","matches":9,"points":0,"rating":0},{"name":"Mongolia","matches":12,"points":0,"rating":0},{"name":"Saint Helena","matches":7,"points":0,"rating":0},{"name":"Slovenia","matches":17,"points":0,"rating":0,"europe":true},{"name":"Mali","matches":10,"points":0,"rating":0},{"name":"Greece","matches":6,"points":0,"rating":0,"europe":true}];
+/* ICC men's T20I rating engine (pure functions; no DOM). */
+var Engine = (function () {
+  function clamp(x, lo, hi) { return Math.max(lo, Math.min(hi, x)); }
+
+  /* Points a team earns from one match. own/opp = ratings just before the match; res = 'W','T','L'. */
+  function matchPoints(own, opp, res) {
+    var bonus = res === 'W' ? 50 : (res === 'L' ? -50 : 0);
+    return own + clamp(opp - own, -40, 40) + bonus;
+  }
+  function flip(res) { return res === 'W' ? 'L' : (res === 'L' ? 'W' : 'T'); }
+
+  /* Share of matches you must win (no ties) to keep your rating level, given the two ratings. */
+  function breakEven(own, opp) {
+    var w = matchPoints(own, opp, 'W'), l = matchPoints(own, opp, 'L');
+    return (own - l) / (w - l);
+  }
+
+  /* rows: [{name, matches, points, rating (printed), europe}] in published order. */
+  function makeState(rows) {
+    var teams = {}, order = [];
+    rows.forEach(function (r, i) {
+      var p = r.points, m = r.matches;
+      if (r.useRating) { p = r.rating * r.matches; }   // row whose printed points and matches do not reconcile
+      teams[r.name] = { name: r.name, points: p, matches: m, order: i, europe: !!r.europe, printed: r.rating };
+      order.push(r.name);
+    });
+    return { teams: teams, order: order };
+  }
+  function clone(s) {
+    var t = {};
+    Object.keys(s.teams).forEach(function (k) { var o = s.teams[k]; t[k] = { name: o.name, points: o.points, matches: o.matches, order: o.order, europe: o.europe, printed: o.printed }; });
+    return { teams: t, order: s.order.slice() };
+  }
+  function rating(s, name) { var t = s.teams[name]; return t.matches > 0 ? t.points / t.matches : 0; }
+  function ranking(s) {
+    return s.order.slice().sort(function (a, b) {
+      var d = rating(s, b) - rating(s, a);
+      if (Math.abs(d) > 1e-9) { return d; }
+      return s.teams[a].order - s.teams[b].order;
+    });
+  }
+  function rankOf(s, name) { return ranking(s).indexOf(name) + 1; }
+
+  /* Play one match: a (result res for a) v b. Mutates s. Returns details. */
+  function play(s, a, b, res) {
+    var ra = rating(s, a), rb = rating(s, b);
+    var pa = matchPoints(ra, rb, res), pb = matchPoints(rb, ra, flip(res));
+    s.teams[a].points += pa; s.teams[a].matches += 1;
+    s.teams[b].points += pb; s.teams[b].matches += 1;
+    return { ratingA: ra, ratingB: rb, pointsA: pa, pointsB: pb, breakEvenA: breakEven(ra, rb) };
+  }
+
+  /* W/L order for a series: results alternate, evenly spread. */
+  function interleave(w, l) {
+    var out = [], cw = 0, cl = 0, n = w + l;
+    for (var i = 0; i < n; i++) {
+      if (cl >= l || (cw < w && (cw + 0.5) * l <= (cl + 0.5) * w)) { out.push('W'); cw++; } else { out.push('L'); cl++; }
+    }
+    return out;
+  }
+
+  /* Parse a pasted ICC table. Accepts lines like "37 Denmark 20 1,682 84" or "Denmark<TAB>20<TAB>1682<TAB>84". */
+  function parseTable(text) {
+    var rows = [], re = /^\s*(?:\d+\s+)?([^\d\t][^\t]*?)[\t ]+([\d,]+)[\t ]+([\d,]+)[\t ]+(\d+)\s*$/;
+    text.split(/\r?\n/).forEach(function (line) {
+      var m = re.exec(line);
+      if (!m) { return; }
+      var matches = parseInt(m[2].replace(/,/g, ''), 10), points = parseInt(m[3].replace(/,/g, ''), 10), rt = parseInt(m[4], 10);
+      if (matches > 0) { rows.push({ name: m[1].trim(), matches: matches, points: points, rating: rt }); }
+    });
+    return rows;
+  }
+
+  return { matchPoints: matchPoints, flip: flip, breakEven: breakEven, makeState: makeState, clone: clone, rating: rating, ranking: ranking, rankOf: rankOf, play: play, interleave: interleave, parseTable: parseTable };
+})();
+if (typeof module !== 'undefined') { module.exports = Engine; }
+
+(function () {
+  var E = Engine, BASE = E.makeState(DATA), state = E.clone(BASE);
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function f1(x) { return x.toFixed(1); }
+  function sgn(x) { var v = Math.round(x * 10) / 10; return (v > 0 ? '+' : (v < 0 ? '\u2212' : '')) + Math.abs(v).toFixed(1); }
+  function rk(n) { return '#' + n; }
+
+  function optionsHtml(s, exclude, selected) {
+    var rank = E.ranking(s), eu = [], rest = [];
+    rank.forEach(function (n, i) {
+      if (n === exclude) { return; }
+      var o = '<option value="' + esc(n) + '"' + (n === selected ? ' selected' : '') + '>' + esc(n) + ' (' + rk(i + 1) + ', ' + f1(E.rating(s, n)) + ')</option>';
+      (s.teams[n].europe ? eu : rest).push(o);
+    });
+    return '<optgroup label="Europe">' + eu.join('') + '</optgroup><optgroup label="Rest of the world">' + rest.join('') + '</optgroup>';
+  }
+
+  /* ---------- 1. series grid ---------- */
+  function renderGrid() {
+    var a = $('pl-a').value, b = $('pl-b').value, n = parseInt($('pl-n').value, 10) || 1;
+    if (a === b) { $('pl-grid').innerHTML = '<p>Pick two different teams.</p>'; return; }
+    var a0 = E.rating(state, a), b0 = E.rating(state, b), ra0 = E.rankOf(state, a), rb0 = E.rankOf(state, b);
+    var h = '<table><thead><tr><th>' + esc(a) + ' v ' + esc(b) + '</th><th class="num">' + esc(a) + ' rating</th><th class="num">rank</th><th class="num">' + esc(b) + ' rating</th><th class="num">rank</th></tr></thead><tbody>';
+    h += '<tr><td><em>Now</em></td><td class="num">' + f1(a0) + '</td><td class="num">' + rk(ra0) + '</td><td class="num">' + f1(b0) + '</td><td class="num">' + rk(rb0) + '</td></tr>';
+    for (var w = n; w >= 0; w--) {
+      var s = E.clone(state), seq = E.interleave(w, n - w);
+      seq.forEach(function (r) { E.play(s, a, b, r); });
+      var ra = E.rating(s, a), rb = E.rating(s, b);
+      h += '<tr><td>' + esc(a) + ' win ' + w + ', lose ' + (n - w) + '</td><td class="num">' + f1(ra) + ' (' + sgn(ra - a0) + ')</td><td class="num">' + rk(E.rankOf(s, a)) + '</td><td class="num">' + f1(rb) + ' (' + sgn(rb - b0) + ')</td><td class="num">' + rk(E.rankOf(s, b)) + '</td></tr>';
+    }
+    $('pl-grid').innerHTML = h + '</tbody></table>';
+    var be = E.breakEven(a0, b0);
+    $('pl-grid-note').textContent = esc0(a) + ' must win about ' + Math.round(be * 100) + '% of matches against ' + esc0(b) + ' just to keep its rating level. Results alternate through the series; other teams are held at their current ratings.';
+  }
+  function esc0(s) { return s; }
+
+  /* ---------- 2. season builder ---------- */
+  var fixtures = [{ opp: 'Scotland', res: 'L' }, { opp: 'Spain', res: 'L' }, { opp: 'Jersey', res: 'W' }, { opp: 'Portugal', res: 'W' }, { opp: 'Guernsey', res: 'W' }];
+  function renderSeason() {
+    var t = $('sb-team').value, s = E.clone(state), r0 = E.rating(s, t), k0 = E.rankOf(s, t);
+    fixtures = fixtures.filter(function (f) { return f.opp !== t && s.teams[f.opp]; });
+    var h = '<table><thead><tr><th>#</th><th>Opponent (rating before)</th><th>Result</th><th class="num">Points earned</th><th class="num">Win rate needed to hold rating</th><th class="num">Your rating after</th><th class="num">Rank after</th><th><span class="sr-only">Remove</span></th></tr></thead><tbody>';
+    fixtures.forEach(function (f, i) {
+      var d = E.play(s, t, f.opp, f.res);
+      h += '<tr><td>' + (i + 1) + '</td><td>' + esc(f.opp) + ' (' + f1(d.ratingB) + ')</td><td><select class="sb-res" data-i="' + i + '" aria-label="Result of match ' + (i + 1) + '"><option value="W"' + (f.res === 'W' ? ' selected' : '') + '>Win</option><option value="T"' + (f.res === 'T' ? ' selected' : '') + '>Tie</option><option value="L"' + (f.res === 'L' ? ' selected' : '') + '>Loss</option></select></td><td class="num">' + f1(d.pointsA) + '</td><td class="num">' + Math.round(d.breakEvenA * 100) + '%</td><td class="num">' + f1(E.rating(s, t)) + '</td><td class="num">' + rk(E.rankOf(s, t)) + '</td><td><button type="button" class="pl-x" data-i="' + i + '" aria-label="Remove match ' + (i + 1) + '">\u00d7</button></td></tr>';
+    });
+    if (!fixtures.length) { h += '<tr><td colspan="8">No matches yet. Add a series below.</td></tr>'; }
+    $('sb-rows').innerHTML = h + '</tbody></table>';
+    var r1 = E.rating(s, t), k1 = E.rankOf(s, t), wm = state.teams[t].matches;
+    $('sb-summary').textContent = t + ': rating ' + f1(r0) + ' \u2192 ' + f1(r1) + ' (' + sgn(r1 - r0) + '), rank ' + rk(k0) + ' \u2192 ' + rk(k1) + ', after ' + fixtures.length + ' match' + (fixtures.length === 1 ? '' : 'es') + ' on a base of ' + wm + ' weighted matches.';
+    var rank = E.ranking(s), i1 = k1 - 1, lo = Math.max(0, i1 - 4), hi = Math.min(rank.length, i1 + 4);
+    var l = '<table><thead><tr><th>Rank after</th><th>Team</th><th class="num">Rating</th></tr></thead><tbody>';
+    for (var j = lo; j < hi; j++) { l += '<tr' + (rank[j] === t ? ' class="pl-me"' : '') + '><td>' + (j + 1) + '</td><td>' + esc(rank[j]) + '</td><td class="num">' + f1(E.rating(s, rank[j])) + '</td></tr>'; }
+    $('sb-ladder').innerHTML = l + '</tbody></table>';
+  }
+  function fillTeamSelects() {
+    var keepA = $('pl-a').value || 'Portugal', keepB = $('pl-b').value || 'Malaysia', keepT = $('sb-team').value || 'Denmark', keepO = $('sb-opp').value || 'Italy';
+    if (!state.teams[keepA]) { keepA = E.ranking(state)[34]; }
+    if (!state.teams[keepB]) { keepB = E.ranking(state)[24]; }
+    if (!state.teams[keepT]) { keepT = E.ranking(state)[36]; }
+    if (!state.teams[keepO] || keepO === keepT) { keepO = E.ranking(state)[22]; }
+    $('pl-a').innerHTML = optionsHtml(state, null, keepA);
+    $('pl-b').innerHTML = optionsHtml(state, null, keepB);
+    $('sb-team').innerHTML = optionsHtml(state, null, keepT);
+    $('sb-opp').innerHTML = optionsHtml(state, keepT, keepO);
+  }
+  function renderAll() { renderGrid(); renderSeason(); }
+
+  $('pl-a').addEventListener('change', renderGrid);
+  $('pl-b').addEventListener('change', renderGrid);
+  $('pl-n').addEventListener('input', renderGrid);
+  $('sb-team').addEventListener('change', function () { var o = $('sb-opp').value; $('sb-opp').innerHTML = optionsHtml(state, $('sb-team').value, o === $('sb-team').value ? null : o); renderSeason(); });
+  $('sb-add').addEventListener('click', function () {
+    var opp = $('sb-opp').value, n = Math.max(1, Math.min(20, parseInt($('sb-n').value, 10) || 1));
+    var w = Math.max(0, Math.min(n, parseInt($('sb-w').value, 10) || 0)), t = Math.max(0, Math.min(n - w, parseInt($('sb-t').value, 10) || 0)), l = n - w - t;
+    var seq = E.interleave(w, l);
+    seq.forEach(function (r) { fixtures.push({ opp: opp, res: r }); });
+    for (var i = 0; i < t; i++) { fixtures.push({ opp: opp, res: 'T' }); }
+    renderSeason();
+  });
+  $('sb-clear').addEventListener('click', function () { fixtures = []; renderSeason(); });
+  $('sb-rows').addEventListener('change', function (e) { if (e.target.className === 'sb-res') { fixtures[parseInt(e.target.getAttribute('data-i'), 10)].res = e.target.value; renderSeason(); } });
+  $('sb-rows').addEventListener('click', function (e) { if (e.target.className === 'pl-x') { fixtures.splice(parseInt(e.target.getAttribute('data-i'), 10), 1); renderSeason(); } });
+
+  /* ---------- import a newer ICC table ---------- */
+  $('pl-use').addEventListener('click', function () {
+    var rows = E.parseTable($('pl-paste').value);
+    if (rows.length < 20) { $('pl-status').textContent = 'Could not read at least 20 rows. Paste the ICC table with team, matches, points and rating on each line.'; return; }
+    var eu = {}; DATA.forEach(function (d) { if (d.europe) { eu[d.name] = true; } });
+    rows.forEach(function (r) { r.europe = !!eu[r.name]; });
+    state = E.makeState(rows); fixtures = fixtures.filter(function (f) { return state.teams[f.opp]; });
+    fillTeamSelects(); renderAll();
+    $('pl-status').textContent = 'Using your pasted table (' + rows.length + ' teams). Team names must match the ICC spelling.';
+  });
+  $('pl-reset').addEventListener('click', function () { state = E.clone(BASE); fillTeamSelects(); renderAll(); $('pl-status').textContent = 'Back to the 25 October 2026 table.'; });
+
+  fillTeamSelects(); renderAll();
+})();
+
+</script>
+</div>
       </article>
       <nav class="article-foot" aria-label="More drafts"><a href="index.html">← All drafts</a><a href="bilateral-tours-europe.html">Next: Who tours whom →</a></nav>
     </div>
